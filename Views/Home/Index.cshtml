@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Employees";
+}
+
+<h2>Employee List</h2>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Department</th>
+        <th>Salary</th>
+    </tr>
+    @foreach (var emp in ViewBag.Employees)
+    {
+        <tr>
+            <td>@emp["emp_id"]</td>
+            <td>@emp["emp_name"]</td>
+            <td>@emp["email"]</td>
+            <td>@emp["phone"]</td>
+            <td>@emp["department"]</td>
+            <td>@emp["salary"]</td>
+        </tr>
+    }
+</table>
